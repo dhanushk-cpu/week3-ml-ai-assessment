@@ -1,0 +1,47 @@
+text,category
+Card charged twice for monthly plan,Billing
+Need copy of last invoice for tax,billing
+Subscription price increased,BILLING
+Refund not received after cancel,Billing
+Wrong tax rate on my receipt,billing
+Payment failed with valid card,Billing
+Update billing email address,BILLING
+Charged for pro still on basic,Billing
+Disputing late payment fee,billing
+Switch to yearly billing cycle,Billing
+Promo code failed at checkout,BILLING
+Bank transfer not in balance,Billing
+Duplicate charge on statement,Billing
+Download last year invoices,billing
+App crashes opening csv export,Technical
+Api returning 502 gateway error,technical
+Charts not loading on firefox,TECHNICAL
+Webhooks delayed by ten mins,Technical
+Excel export times out,technical
+Search ignores date filter,TECHNICAL
+Mobile app freezes on upload,Technical
+Sso login throws 500 error,technical
+Scheduled reports not arriving,TECHNICAL
+Slow loading when using tags,Technical
+Dark mode resets on refresh,technical
+Workflow fails with symbols,TECHNICAL
+Sync job stuck on pending,Technical
+Pdf preview shows blank page,technical
+Forgot password reset link,Account
+Change primary profile email,account
+Locked out after failed logins,ACCOUNT
+Remove old team member,Account
+Two factor code not working,account
+Delete account and my data,ACCOUNT
+Teammate never got invite,Account
+Cannot update display name,account
+Permissions reset to viewer,ACCOUNT
+Transfer workspace ownership,Account
+Card charged twice for monthly plan,billing
+App crashes opening csv export,TECHNICAL
+Api returning 502 gateway error,Technical
+Forgot password reset link,account
+Locked out after failed logins,Account
+,Billing
+Search ignores date filter,
+,Account

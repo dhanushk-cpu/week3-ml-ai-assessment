@@ -1,0 +1,57 @@
+Contract Question & Answer System Using RAG
+
+1. Problem Statement
+
+Employees spend considerable time reading lengthy contracts to find specific information. A 60-page contract makes manual searching difficult and time-consuming.
+
+2. Recommended Approach
+
+I recommend using Retrieval-Augmented Generation (RAG) with an LLM.
+
+The system will:
+
+- Accept a 60-page PDF contract.
+- Extract and split the document into smaller text chunks.
+- Convert chunks into embeddings.
+- Store embeddings in a vector database.
+- Retrieve relevant information based on user questions.
+- Generate answers using an LLM.
+- Display answers with contract page references.
+
+3. Data Requirements
+
+- Original 60-page contract in PDF format.
+- Extracted contract text.
+- Document chunks with page numbers.
+- Embedding model.
+- Vector database.
+- Test questions and verified answers.
+
+4. Evaluation Metrics and Targets
+
+- Answer accuracy: At least 90%.
+- Citation accuracy: At least 95%.
+- Response time: Under 10 seconds per question.
+- Hallucination: Minimize unsupported answers; system must say "Information not found" when evidence is insufficient.
+
+5. Estimated Build Time
+
+Estimated development time: 5–7 working days.
+
+- Day 1: PDF text extraction.
+- Day 2: Text chunking and preprocessing.
+- Day 3: Embedding generation and vector database setup.
+- Day 4: RAG and LLM integration.
+- Day 5: Question-answer testing.
+- Days 6–7: Evaluation, improvements and deployment.
+
+6. Key Trade-offs
+
+- RAG provides answers based on the actual contract but requires document processing.
+- LLMs provide natural-language answers but may generate incorrect information.
+- Vector databases improve document retrieval but add setup and maintenance costs.
+- Human legal review is required for important legal decisions.
+
+Conclusion
+
+The proposed RAG-based contract Q&A system will help employees find contract information quickly, reduce manual searching and provide answers with supporting page references. Important legal decisions will always require human verification.
